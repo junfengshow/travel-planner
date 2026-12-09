@@ -1,0 +1,19 @@
+{
+  "name": "travel-planner",
+  "private": true,
+  "workspaces": [
+    "apps/travel-web"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace travel-web",
+    "build": "npm run build --workspace travel-web",
+    "start:agent": "uv run --locked --project apps/travel-agent-api uvicorn travel_agent_api.api:app --app-dir apps/travel-agent-api --host 127.0.0.1 --port 8788",
+    "test": "uv run --project apps/travel-agents pytest apps/travel-agents/tests && npm run test:agent",
+    "test:agent": "uv run --locked --project apps/travel-agent-api pytest apps/travel-agent-api/tests",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "prettier": "3.10.2"
+  }
+}

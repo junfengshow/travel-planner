@@ -1,0 +1,122 @@
+.agent-home {
+  display: grid;
+  min-height: 100dvh;
+  align-items: center;
+  padding: clamp(18px, 5vw, 64px);
+  background: #f7f6f2;
+  color: #1d2c29;
+}
+
+.agent-home-inner {
+  width: min(100%, 960px);
+  margin-inline: auto;
+}
+
+.agent-home-cover {
+  display: grid;
+  min-height: clamp(220px, 35vw, 350px);
+  align-content: end;
+  justify-items: start;
+  gap: 11px;
+  padding: clamp(24px, 6vw, 58px);
+  border-radius: 20px;
+  background:
+    linear-gradient(85deg, #1d302af0 2%, #213a36b8 40%, #213a3638 100%),
+    url('/west-lake.jpg') center 54% / cover #39564c;
+  color: #fffdfa;
+}
+
+.agent-home-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 650;
+  letter-spacing: 0.08em;
+}
+
+.agent-home-cover h1 {
+  font-size: clamp(2.5rem, 6.5vw, 4.75rem);
+  line-height: 1.1;
+  letter-spacing: -0.045em;
+}
+
+.agent-home-entries {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.agent-home .agent-entry {
+  --entry-color: #992e38;
+  --entry-surface: #f7e9e7;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 14px;
+  min-height: 108px;
+  padding: 18px clamp(12px, 3vw, 28px);
+  border: 1px solid #e3e1d9;
+  border-radius: 15px;
+  background: white;
+  text-decoration: none;
+}
+
+.agent-home .agent-entry--assistant {
+  --entry-color: #16614f;
+  --entry-surface: #e6f2eb;
+}
+
+.agent-home .agent-entry:hover {
+  border-color: var(--entry-color);
+}
+
+.agent-home .agent-entry:focus-visible {
+  outline-color: var(--entry-color);
+}
+
+.agent-entry-icon {
+  display: grid;
+  width: 48px;
+  height: 48px;
+  place-items: center;
+  border-radius: 12px;
+  background: var(--entry-surface);
+  color: var(--entry-color);
+}
+
+.agent-entry h2 {
+  font-size: clamp(1.18rem, 2.8vw, 1.56rem);
+}
+
+.agent-entry p {
+  margin: 4px 0 0;
+  color: #526862;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.agent-entry-arrow {
+  color: var(--entry-color);
+}
+
+.route-loading {
+  display: grid;
+  min-height: 100dvh;
+  place-items: center;
+  color: #526862;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 560px) {
+  .agent-home-entries {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+    margin-top: 10px;
+  }
+
+  .agent-home .agent-entry {
+    min-height: 76px;
+    padding: 12px;
+  }
+}

@@ -1,0 +1,196 @@
+.process-content {
+  height: 100%;
+  min-width: 0;
+}
+
+.process-steps ol {
+  display: grid;
+  gap: 7px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.process-detail-header,
+.process-step summary,
+.process-step-meta,
+.process-run-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.process-run-meta,
+.process-step-title > span,
+.process-step-meta,
+.process-step-content > p {
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+
+.process-detail-header {
+  justify-content: start;
+  margin-bottom: 6px;
+}
+
+.process-detail-header h2 {
+  font-size: 1.05rem;
+}
+
+.process-round-select {
+  margin-inline-start: auto;
+  padding: 5px 7px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: white;
+  color: inherit;
+  font-size: 0.8rem;
+}
+
+.process-run-meta {
+  justify-content: start;
+}
+
+.process-status {
+  display: inline-flex;
+  flex-shrink: 0;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: #edf0ee;
+  color: #496156;
+  font-size: 0.7rem;
+  white-space: nowrap;
+}
+
+.process-status[data-status='completed'] {
+  background: #e4f2e8;
+  color: #175438;
+}
+
+.process-status[data-status='running'] {
+  background: #e6eff8;
+  color: #375572;
+}
+
+.process-status[data-status='failed'] {
+  background: #fbece7;
+  color: #873827;
+}
+
+.process-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+  margin: 8px 0;
+}
+
+.process-metrics > div {
+  padding: 6px 8px;
+  border-radius: 6px;
+  background: #eef3f0;
+}
+
+.process-metrics dt {
+  color: var(--muted);
+  font-size: 0.72rem;
+}
+
+.process-metrics dd {
+  margin: 3px 0 0;
+  font-size: 0.9rem;
+  font-weight: 650;
+}
+
+.process-run-detail {
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: white;
+}
+
+.process-output-section,
+.process-steps {
+  display: grid;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.process-data h4 {
+  color: #31473d;
+  font-size: 0.8rem;
+}
+
+.process-data pre {
+  max-height: 270px;
+  margin: 5px 0 0;
+  padding: 8px;
+  overflow: auto;
+  border-radius: 6px;
+  background: #f2f6f3;
+  color: #243931;
+  font-family: ui-monospace, 'SFMono-Regular', Consolas, monospace;
+  font-size: 0.76rem;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.process-reply {
+  margin-top: 5px;
+  padding: 8px;
+  border-radius: 6px;
+  background: #f2f6f3;
+  font-size: 0.83rem;
+  line-height: 1.65;
+}
+
+.process-step {
+  padding: 8px 9px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+}
+
+.process-step summary {
+  cursor: pointer;
+  font-size: 0.83rem;
+}
+
+.process-step-title {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  overflow-wrap: anywhere;
+}
+
+.process-step-title svg {
+  color: var(--assistant-muted);
+}
+
+.process-step[open] .process-step-title svg {
+  transform: rotate(90deg);
+}
+
+.process-step-content {
+  display: grid;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.process-tool-id {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 0.74rem;
+  overflow-wrap: anywhere;
+}
+
+.travel-agent-page .process-error {
+  margin: 7px 0;
+  color: #96392e;
+  font-size: 0.8rem;
+}

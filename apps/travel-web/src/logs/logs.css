@@ -1,0 +1,35 @@
+@reference '../styles.css';
+
+.logs-panel {
+  padding: 0 18px 18px;
+}
+
+.logs-panel .ant-tabs-nav {
+  @apply mb-2;
+}
+
+.log-pagination,
+.log-pagination > div {
+  @apply flex items-center gap-2;
+}
+
+.log-pagination {
+  @apply justify-between;
+  padding: 0 0 8px;
+}
+
+.log-data-table .ant-table-cell {
+  @apply whitespace-nowrap;
+}
+
+.log-data-table .ant-table-expanded-row .ant-table-cell {
+  @apply whitespace-normal;
+}
+
+.log-data-table code {
+  @apply text-muted text-[11px];
+}
+
+.log-state {
+  @apply my-2.5 mx-0;
+}

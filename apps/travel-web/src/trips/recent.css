@@ -1,0 +1,15 @@
+@reference '../styles.css';
+
+.recent-heading {
+  @apply flex items-center justify-between py-4 px-4.5 gap-3;
+}
+
+.recent-heading h2,
+.recent-route {
+  @apply flex items-center gap-2;
+}
+
+.recent-heading h2 svg,
+.recent-route svg {
+  @apply text-accent;
+}

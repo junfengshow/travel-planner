@@ -1,0 +1,160 @@
+.agent-details-content {
+  --accent-soft: #e4f2ea;
+  --accent-line: #a2c7b6;
+  display: grid;
+  align-content: start;
+  gap: 14px;
+}
+
+.agent-details-panel {
+  min-width: 0;
+  padding: clamp(12px, 2.8vw, 22px);
+  border: 1px solid var(--assistant-line);
+  border-radius: 12px;
+  background: white;
+}
+
+.agent-details-panel h2 {
+  margin-bottom: 12px;
+  font-size: 1.05rem;
+}
+
+.agent-map-heading,
+.agent-prompt-caption,
+.agent-prompt-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.agent-map-heading {
+  margin-bottom: 12px;
+}
+
+.agent-details-panel .agent-map-heading h2 {
+  margin: 0;
+}
+
+.agent-map-heading span,
+.agent-prompt-caption span,
+.agent-prompt-panel p,
+.agent-details-panel li > p,
+.agent-local-fallback p {
+  color: var(--assistant-muted);
+  font-size: 0.79rem;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.agent-tools {
+  display: grid;
+  gap: 7px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.agent-tools li,
+.agent-local-fallback {
+  min-width: 0;
+  padding: 9px 11px;
+  border: 1px solid var(--assistant-line);
+  border-radius: 8px;
+  background: #f9fbfa;
+}
+
+.agent-tools li[data-selected='true'],
+.agent-local-fallback[data-selected='true'] {
+  border-color: #83aa96;
+  background: #eef7f1;
+}
+
+.agent-tools summary {
+  font-size: 0.83rem;
+  cursor: pointer;
+}
+
+.agent-tools code {
+  margin-left: 6px;
+  color: var(--assistant-muted);
+  font-size: 0.75rem;
+  overflow-wrap: anywhere;
+}
+
+.agent-tools pre {
+  max-height: 230px;
+  overflow: auto;
+  padding: 9px;
+  border-radius: 7px;
+  background: #eaf0ed;
+  font-size: 0.74rem;
+}
+
+.agent-local-fallback {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.agent-local-fallback svg {
+  margin-top: 3px;
+  color: var(--assistant-accent);
+}
+
+.agent-prompt-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.travel-agent-page .agent-prompt-tabs button,
+.travel-agent-page .agent-prompt-actions button {
+  padding: 6px 9px;
+  border: 1px solid #cbded3;
+  border-radius: 7px;
+  background: white;
+  color: var(--assistant-accent);
+  font-size: 0.8rem;
+}
+
+.travel-agent-page .agent-prompt-tabs button[aria-pressed='true'] {
+  background: var(--accent-soft);
+}
+
+.travel-agent-page .agent-prompt-panel textarea {
+  display: block;
+  width: 100%;
+  min-height: 140px;
+  margin-top: 8px;
+  padding: 10px;
+  resize: vertical;
+  border: 1px solid #cbded3;
+  border-radius: 8px;
+  color: inherit;
+  font: inherit;
+  font-size: 0.84rem;
+  line-height: 1.6;
+}
+
+.agent-prompt-actions {
+  justify-content: flex-start;
+  margin-top: 10px;
+  color: var(--assistant-accent);
+  font-size: 0.78rem;
+}
+
+.travel-agent-page .agent-prompt-actions button[type='submit'] {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: var(--assistant-accent);
+  color: white;
+}
+
+.travel-agent-page .agent-prompt-actions button:disabled {
+  opacity: 0.55;
+}

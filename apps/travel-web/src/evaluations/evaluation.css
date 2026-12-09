@@ -1,0 +1,185 @@
+@reference '../styles.css';
+
+.evaluation-layout {
+  @apply grid;
+  grid-template-columns: minmax(235px, 1fr) minmax(0, 2fr);
+  align-items: start;
+  @apply gap-4;
+}
+
+.evaluation-actions,
+.evaluation-toggle {
+  @apply flex items-center gap-2;
+}
+
+.evaluation-actions {
+  @apply flex-wrap;
+}
+
+.evaluation-toggle {
+  @apply text-[13px] font-[650];
+}
+
+.evaluation-heading {
+  @apply flex-wrap py-[15px] px-4.5 border-b border-b-line;
+}
+
+.evaluation-cases,
+.evaluation-checks {
+  @apply list-none m-0 p-0 text-[13px];
+}
+
+.evaluation-cases li {
+  @apply flex items-center justify-between gap-2.5 py-3 px-4.5;
+}
+
+.evaluation-cases li + li {
+  @apply border-t border-t-line;
+}
+
+.evaluation-cases li > div {
+  @apply flex items-center flex-wrap gap-y-[5px] gap-x-2;
+}
+
+.evaluation-cases button {
+  @apply shrink-0;
+}
+
+.evaluation-case-title {
+  @apply min-w-0 wrap-anywhere;
+}
+
+.evaluation-case-actions {
+  @apply shrink-0 justify-end;
+}
+
+.case-editor {
+  @apply grid gap-4 mt-3;
+}
+
+.case-editor-fields {
+  @apply grid grid-cols-2 gap-3;
+}
+
+.case-editor-fields > label {
+  @apply grid gap-1.5;
+}
+
+.case-assertions {
+  @apply grid gap-2 min-w-0 m-0 p-[9px] border border-[#d9d9d9] rounded-lg;
+}
+
+.case-assertions > button {
+  justify-self: start;
+}
+
+.case-assertion-row {
+  @apply grid;
+  grid-template-columns: minmax(110px, 1.2fr) minmax(70px, 0.8fr) minmax(80px, 1fr) auto;
+  @apply items-center gap-2;
+}
+
+.case-editor-actions {
+  @apply flex justify-end gap-2;
+}
+
+@media (max-width: 480px) {
+  .case-assertion-row {
+    @apply grid-cols-2;
+  }
+
+  .case-assertion-row > button {
+    justify-self: end;
+  }
+}
+
+.evaluation-history {
+  @apply flex flex-wrap items-center gap-1.5 text-muted text-[12px] max-w-full;
+}
+
+.evaluation-metrics {
+  @apply grid;
+  grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+  @apply gap-2.5 m-0 py-3.5 px-4.5 border-b border-b-line;
+}
+
+.evaluation-metrics > div {
+  @apply py-2 px-2.5 rounded-[7px] bg-surface;
+}
+
+.evaluation-metrics dt,
+.evaluation-checks dt {
+  @apply text-muted text-[12px];
+}
+
+.evaluation-metrics dd {
+  margin: 4px 0 0;
+  @apply font-bold text-[clamp(14px,2vw,19px)] tabular-nums;
+}
+
+.evaluation-checks {
+  margin: 0 18px 12px;
+  @apply border border-line rounded-lg;
+}
+
+.evaluation-checks > li {
+  @apply py-[9px] px-[11px];
+}
+
+.evaluation-checks dl {
+  @apply grid grid-cols-2 gap-y-1.5 gap-x-2.5;
+  margin: 6px 0 0;
+}
+
+.evaluation-checks dd {
+  @apply wrap-anywhere;
+  margin: 2px 0 0;
+}
+
+.evaluation-judge-meta,
+.evaluation-langfuse-meta {
+  @apply flex flex-wrap gap-y-[5px] gap-x-[13px] wrap-anywhere py-2 px-4.5 border-b border-b-line;
+}
+
+.evaluation-trace-reference {
+  margin: 0 18px 12px;
+  @apply wrap-anywhere;
+}
+
+.evaluation-judge {
+  margin: 0 18px 12px;
+  @apply py-[9px] px-[11px] border border-line rounded-lg;
+}
+
+.evaluation-judge h4 {
+  @apply m-0;
+}
+
+.evaluation-judge-summary {
+  @apply mt-1.5;
+}
+
+.evaluation-judge-dimensions {
+  @apply list-none;
+  margin: 8px 0 0;
+  @apply p-0;
+}
+
+.evaluation-judge-dimensions > li {
+  @apply py-[7px] px-0 border-t border-t-line;
+}
+
+.evaluation-judge-dimensions p {
+  @apply mt-[3px] text-muted wrap-anywhere;
+}
+
+.evaluation-empty,
+.evaluation-case-error {
+  @apply my-[13px] mx-4.5;
+}
+
+@media (max-width: 970px) {
+  .evaluation-layout {
+    @apply grid-cols-1;
+  }
+}

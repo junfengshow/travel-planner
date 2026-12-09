@@ -1,0 +1,23 @@
+@reference '../styles.css';
+
+.settings-panel {
+  @apply max-w-180 p-5.5;
+}
+
+.settings-panel + .settings-panel {
+  @apply mt-4;
+}
+
+.settings-form {
+  @apply grid grid-cols-1 gap-4.5;
+}
+
+.settings-actions {
+  @apply pt-[15px] border-t border-t-line;
+}
+
+@media (max-width: 520px) {
+  .settings-panel {
+    @apply p-[15px];
+  }
+}

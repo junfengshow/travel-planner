@@ -1,0 +1,165 @@
+@reference './styles.css';
+
+.itinerary-back {
+  @apply mb-2 no-underline;
+}
+.result-status {
+  @apply grid gap-[7px] justify-items-end text-right;
+}
+.result-status > span:last-child {
+  @apply text-muted text-[12px];
+}
+.status-pill {
+  margin-inline-end: 0;
+}
+.timeline-panel,
+.alternatives {
+  @apply p-[21px];
+}
+.day-heading {
+  padding: 1px 0 10px;
+}
+.timeline-stop:not(:last-child) {
+  @apply mb-[5px];
+}
+.transfer {
+  @apply flex items-center flex-wrap gap-y-[5px] gap-x-2;
+  margin: 5px 0 5px 42px;
+  @apply py-[7px] px-2 text-muted bg-surface rounded-[7px] text-[11px];
+}
+.event {
+  @apply grid;
+  grid-template-columns: 38px 31px minmax(0, 1fr) 30px;
+  align-items: start;
+  @apply gap-2 border border-line rounded-panel p-[9px] bg-white;
+}
+.event-time {
+  @apply grid gap-[3px] pt-0.5 tabular-nums;
+}
+.event-time strong {
+  @apply text-[12px];
+}
+.event-time span,
+.event-body p {
+  @apply text-[11px] text-muted;
+}
+.event-icon {
+  @apply rounded-lg grid place-items-center w-7.5 h-7.5 bg-accent-soft text-accent;
+}
+.event-outbound,
+.event-return {
+  @apply bg-[#eaf1fb] text-[#365785];
+}
+.event-activity {
+  @apply bg-[#f2ebdb] text-[#835f38];
+}
+.event-body p {
+  @apply leading-[1.45] mt-[3px];
+}
+.event-body p svg {
+  @apply align-[-2px];
+}
+.event-price {
+  @apply flex items-center flex-wrap gap-[5px] mt-1.5 text-[12px];
+}
+.event-price a {
+  @apply ml-[3px];
+}
+.alternative-grid {
+  @apply grid grid-cols-2 gap-2;
+}
+.alternative {
+  @apply border border-line rounded-[9px] p-2.5 min-w-0;
+}
+.alternative .section-line {
+  @apply gap-1.5 flex-wrap;
+}
+.alternative p {
+  @apply leading-[1.55];
+  margin: 5px 0 7px;
+  @apply text-[12px] text-muted;
+}
+.alternative strong {
+  @apply text-[13px];
+}
+.alternative-actions {
+  @apply flex gap-[7px] items-center;
+}
+.revise .ant-input {
+  margin: 10px 0 7px;
+  @apply text-[12px];
+}
+.prompt-suggestions {
+  @apply flex items-center flex-wrap gap-[5px] mb-[9px];
+}
+.total-amount {
+  @apply text-[33px] font-[750] tracking-[-0.065em] mt-[9px] text-ink;
+}
+.budget-meta {
+  @apply text-muted text-[11px];
+}
+.cost-line {
+  @apply flex items-start justify-between gap-2 py-[7px] px-0 text-[11px];
+}
+.cost-line > div {
+  @apply grid gap-[3px];
+}
+.cost-line > div:last-child {
+  @apply text-right flex-none;
+}
+.cost-line small {
+  @apply text-[10px] text-muted;
+}
+.review > .status-pill {
+  @apply mt-[9px];
+}
+.review > button {
+  @apply mt-2;
+}
+.issue-list li {
+  @apply py-2 px-0 border-t border-t-line text-[12px];
+}
+.issue-list li div {
+  @apply flex gap-1.5;
+}
+.issue-list small {
+  @apply block text-muted text-[11px] leading-[1.5];
+}
+.issue-list p {
+  @apply leading-[1.5] my-[3px] mx-0;
+}
+.issue-hard,
+.issue-warning {
+  @apply font-[750] text-[#973f32];
+}
+.issue-warning {
+  @apply text-[#8b5a27];
+}
+.delta {
+  @apply flex justify-between text-[12px] bg-surface rounded-[6px] p-[7px];
+}
+.change-list li {
+  @apply grid gap-[3px] border-b border-b-line;
+}
+.change-list li span {
+  @apply text-muted leading-[1.5];
+}
+@media (max-width: 850px) {
+  .timeline-panel,
+  .alternatives {
+    @apply p-[17px];
+  }
+}
+
+@media (max-width: 620px) {
+  .result-status {
+    @apply justify-items-start text-left;
+  }
+  .timeline-panel,
+  .alternatives {
+    @apply p-3;
+  }
+  .alternative-grid {
+    @apply grid-cols-1;
+  }
+}

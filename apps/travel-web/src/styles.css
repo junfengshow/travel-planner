@@ -1,0 +1,183 @@
+@layer theme, base, components, utilities;
+@import 'tailwindcss/theme.css' layer(theme);
+/* 保留项目的基础样式，避免 Preflight 覆盖 Ant Design 组件。 */
+@import 'tailwindcss/utilities.css' layer(utilities) source('./');
+@import '@xyflow/react/style.css';
+@source '../../../node_modules/streamdown/dist/*.js';
+
+@theme {
+  --spacing: 4px;
+  --font-ui: 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
+  --color-ink: #1d2638;
+  --color-muted: #58647a;
+  --color-line: #e1e6ee;
+  --color-surface: #f7f8fb;
+  --color-canvas: #f5f7fb;
+  --radius-lg: 8px;
+  --radius-panel: 10px;
+  --shadow-panel: 0 2px 6px #14244207;
+}
+
+/* 强调色与 Ant Design 共用后台容器注入的变量。 */
+@theme inline {
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-line: var(--accent-line);
+}
+
+:root {
+  @apply font-ui font-normal text-ink bg-canvas;
+  font-synthesis: none;
+}
+* {
+  @apply box-border;
+}
+body {
+  @apply m-0 min-w-75;
+}
+a:focus-visible,
+[tabindex]:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+a {
+  @apply text-inherit;
+}
+h1,
+h2,
+h3,
+p {
+  @apply m-0;
+}
+h2 {
+  @apply text-[19px] leading-[1.35] tracking-[-0.025em];
+}
+h3 {
+  @apply text-[15px] leading-[1.45];
+}
+.setup-layout,
+.result-layout {
+  @apply grid items-start gap-4.5 mt-[17px];
+  grid-template-columns: minmax(0, 2fr) minmax(280px, 1fr);
+}
+.panel {
+  @apply bg-white border border-line shadow-panel rounded-panel min-w-0;
+}
+.trip-form {
+  @apply p-5.5;
+}
+.sidebar-panel {
+  @apply p-5;
+}
+.section-line {
+  @apply flex items-center justify-between gap-[13px];
+}
+.section-line > svg {
+  @apply flex-none text-accent;
+}
+.section-line h2 {
+  @apply flex items-center gap-2;
+}
+.form-title {
+  @apply pb-2.5 border-b border-b-line;
+}
+.section-icon {
+  @apply bg-accent-soft text-accent grid place-items-center w-9 h-9 rounded-lg;
+}
+fieldset {
+  border: 0;
+  @apply m-0 p-0 min-w-0;
+}
+.form-grid {
+  @apply grid gap-y-[15px] gap-x-[13px] mt-[15px];
+}
+.form-select {
+  @apply w-full mt-[7px];
+}
+.form-grid--dates {
+  grid-template-columns: minmax(0, 1.33fr) minmax(0, 1.33fr) minmax(0, 0.6fr) minmax(0, 1fr);
+}
+label,
+.field-title {
+  @apply text-[13px] font-[650] min-w-0;
+}
+.form-grid > label > svg,
+.field-title > svg {
+  @apply text-muted align-[-3px] mr-[5px];
+}
+.form-grid > label > .ant-input {
+  @apply mt-[7px];
+}
+.booking-section {
+  padding: 10px 0 14px;
+  @apply border-b border-b-line;
+}
+.booking-fields {
+  @apply p-[13px] border border-line rounded-panel mt-2.5;
+}
+.booking-fields strong {
+  @apply text-[13px];
+}
+.form-actions {
+  @apply flex justify-between items-center gap-[13px] mt-[17px];
+}
+.form-actions > span,
+.muted {
+  @apply text-muted font-normal text-[12px];
+}
+.muted svg {
+  @apply align-[-3px];
+}
+.issue-list,
+.change-list {
+  @apply list-none p-0;
+  margin: 12px 0 0;
+}
+.demo-card {
+  @apply border border-line rounded-panel bg-white py-4.5 px-5;
+}
+.demo-actions {
+  @apply mt-2 grid gap-0.5;
+}
+.demo-actions > .preset-button {
+  @apply justify-between;
+}
+.confirmation {
+  @apply border-accent-line;
+}
+.confirmation-list {
+  @apply my-[13px] mx-0 text-[12px];
+}
+.confirmation-list div {
+  @apply grid;
+  grid-template-columns: 80px minmax(0, 1fr);
+  @apply gap-2.5 py-[7px] px-0 border-b border-b-line;
+}
+.confirmation-list dt {
+  @apply text-muted;
+}
+.confirmation-list dd {
+  @apply m-0 font-[650];
+}
+.error-text {
+  @apply text-[#9b3d32] mt-[3px] text-[12px] block;
+}
+
+@media (max-width: 1150px) {
+  .form-grid--dates {
+    @apply grid-cols-2;
+  }
+}
+
+@media (max-width: 1020px) and (min-width: 861px), (max-width: 690px) {
+  .setup-layout,
+  .result-layout {
+    @apply grid-cols-1 gap-[13px] mt-[13px];
+  }
+
+  .trip-form,
+  .sidebar-panel {
+    @apply p-4;
+  }
+}

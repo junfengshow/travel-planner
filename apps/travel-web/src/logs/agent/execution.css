@@ -1,0 +1,57 @@
+@reference '../../styles.css';
+
+.execution-info,
+.execution-step-meta {
+  @apply flex flex-wrap items-center gap-[7px];
+}
+
+.execution-steps {
+  @apply grid gap-2 m-0 p-0 list-none;
+}
+
+.execution-step {
+  @apply min-w-0 border border-line rounded-lg;
+}
+
+.execution-step-line {
+  @apply flex items-center gap-[7px] py-[9px] px-2.5;
+}
+
+.execution-step-meta {
+  @apply ml-auto justify-end text-[11px] text-muted;
+}
+
+.execution-step-body {
+  @apply grid gap-[7px];
+  padding: 0 9px 9px;
+}
+
+.execution-substeps {
+  @apply border-t border-t-line pt-[5px];
+}
+
+.execution-substeps .execution-step {
+  @apply bg-surface;
+}
+
+.execution-payload {
+  margin: 0 9px 9px;
+}
+
+.execution-payload h4 {
+  margin: 0 0 5px;
+  @apply text-[12px];
+}
+
+.execution-payload pre {
+  @apply max-h-[255px] overflow-auto m-0 p-2 bg-surface border border-line rounded-[6px] text-ink;
+  @apply text-[11px] leading-[1.55];
+}
+
+.log-details-row {
+  @apply bg-surface whitespace-normal;
+}
+
+.log-details-row .execution-step {
+  @apply bg-white;
+}
